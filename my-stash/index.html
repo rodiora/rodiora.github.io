@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Stash — rodiora</title>
+    <meta name="description" content="My Stash; kişisel eşyalarınızı, kategorilerinizi ve envanterinizi düzenleyip takip etmenizi sağlayan mobil uygulama. Geliştirici: Yusuf Akkaya.">
+    <meta name="theme-color" content="#1D2B4C">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="apple-touch-icon" href="../favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        rodiora: { navy: '#1D2B4C', blue: '#1B49B2', coral: '#FF6B4A', teal: '#00B4A2', amber: '#FFAA2B', studio: '#F7F9FC' }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                        brand: ['"Outfit"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background:#FFFFFF; color:#1D2B4C; font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+        .editorial-title { letter-spacing:-0.03em; line-height:1.08; }
+    </style>
+</head>
+<body class="selection:bg-rodiora-coral selection:text-white">
+
+    <header class="bg-white border-b border-slate-200/80">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+            <a href="../" class="flex items-center gap-3">
+                <svg class="w-10 h-10" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M58 64 C52 28 96 26 132 56 C160 80 156 136 112 178" stroke="#FF6B4A" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M68 82 C104 46 164 62 170 98 C174 128 140 154 114 150" stroke="#00B4A2" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M98 66 C144 64 192 88 192 116 C192 144 146 162 104 146" stroke="#FFAA2B" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M124 84 C132 114 112 134 86 136 C74 138 84 162 134 162" stroke="#1D2B4C" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M74 48 C56 98 34 156 54 186 C70 210 92 174 78 126 C68 90 96 68 126 82" stroke="#1B49B2" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="flex flex-col">
+                    <span class="font-brand font-bold text-2xl tracking-tight text-rodiora-navy leading-none">rodiora</span>
+                    <span class="text-[9px] font-bold tracking-[0.22em] text-rodiora-navy/60 mt-1">MEDYA • YAZILIM • VİDEO</span>
+                </div>
+            </a>
+            <a href="../#kanallar" class="inline-flex items-center gap-2 text-sm font-semibold text-rodiora-navy hover:text-rodiora-blue transition-colors">
+                <i class="fa-solid fa-arrow-left text-xs"></i>
+                <span>Ana Sayfa</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="py-16 sm:py-24 bg-white">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6">
+                <div class="flex flex-col sm:flex-row sm:items-center gap-6 mb-10">
+                    <div class="w-20 h-20 rounded-3xl bg-rodiora-blue text-white flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-box-archive text-3xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-rodiora-teal block mb-2">ANDROID MOBİL UYGULAMA</span>
+                        <h1 class="editorial-title font-extrabold text-4xl sm:text-6xl text-rodiora-navy">My Stash</h1>
+                    </div>
+                </div>
+
+                <p class="text-base sm:text-xl text-slate-600 leading-relaxed max-w-3xl">
+                    My Stash, kişisel eşyalarınızı, kategorilerinizi ve envanterinizi düzenlemenize ve takip etmenize yardımcı olan bir mobil uygulamadır. Oluşturduğunuz tüm envanter bilgileri doğrudan cihazınızda saklanır; hesap oluşturmanız gerekmez.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 mt-12">
+                    <div class="rounded-[24px] bg-rodiora-studio border border-slate-200 p-6">
+                        <span class="w-11 h-11 rounded-xl bg-white border border-slate-200 text-rodiora-teal flex items-center justify-center mb-4"><i class="fa-solid fa-layer-group"></i></span>
+                        <h2 class="font-extrabold text-lg text-rodiora-navy mb-1.5">Eşya & kategori</h2>
+                        <p class="text-sm text-slate-600 leading-relaxed">Eşya adları, kendi kategorileriniz, açıklamalar ve notlarla envanterinizi düzenleyin.</p>
+                    </div>
+                    <div class="rounded-[24px] bg-rodiora-studio border border-slate-200 p-6">
+                        <span class="w-11 h-11 rounded-xl bg-white border border-slate-200 text-rodiora-coral flex items-center justify-center mb-4"><i class="fa-solid fa-mobile-screen"></i></span>
+                        <h2 class="font-extrabold text-lg text-rodiora-navy mb-1.5">Cihazınızda kalır</h2>
+                        <p class="text-sm text-slate-600 leading-relaxed">Envanter bilgileri cihazın yerel depolama alanında saklanır, geliştirici sunucularına gönderilmez.</p>
+                    </div>
+                    <div class="rounded-[24px] bg-rodiora-studio border border-slate-200 p-6">
+                        <span class="w-11 h-11 rounded-xl bg-white border border-slate-200 text-rodiora-amber flex items-center justify-center mb-4"><i class="fa-solid fa-user-slash"></i></span>
+                        <h2 class="font-extrabold text-lg text-rodiora-navy mb-1.5">Hesap gerekmez</h2>
+                        <p class="text-sm text-slate-600 leading-relaxed">Kayıt olmadan, kişisel hesap bilgisi vermeden hemen kullanmaya başlayın.</p>
+                    </div>
+                </div>
+
+                <div class="mt-12 rounded-[28px] bg-rodiora-navy text-white p-7 sm:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-widest text-rodiora-amber mb-2">GİZLİLİK</div>
+                        <h2 class="font-extrabold text-2xl sm:text-3xl">Gizlilik Politikası</h2>
+                        <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-xl">Uygulamanın hangi bilgileri işlediğini, verilerin nasıl saklandığını ve Google AdMob reklamlarını okuyun. Türkçe ve İngilizce.</p>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-3 shrink-0">
+                        <a href="privacy-policy.html" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-rodiora-coral hover:bg-white hover:text-rodiora-navy text-white font-bold text-sm transition-colors">
+                            <span>Gizlilik Politikası</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                        <a href="privacy-policy.html#en" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-bold text-sm transition-colors">
+                            <span>Privacy Policy (EN)</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="p-5 rounded-2xl bg-rodiora-studio border border-slate-200/80 flex items-center gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-rodiora-blue text-white flex items-center justify-center shrink-0"><i class="fa-solid fa-code text-sm"></i></div>
+                        <div>
+                            <div class="text-xs font-semibold text-slate-500">Geliştirici</div>
+                            <div class="font-bold text-base text-rodiora-navy">Yusuf Akkaya</div>
+                        </div>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-rodiora-studio border border-slate-200/80 flex items-center gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-rodiora-navy text-white flex items-center justify-center shrink-0"><i class="fa-solid fa-envelope text-sm"></i></div>
+                        <div class="min-w-0">
+                            <div class="text-xs font-semibold text-slate-500">Destek E-Postası</div>
+                            <a href="mailto:rodioradijital@gmail.com" class="font-bold text-base text-rodiora-navy hover:text-rodiora-blue transition-colors break-all">rodioradijital@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white border-t border-slate-200 py-8">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 font-medium">
+            <div>© 2026 rodiora. Tüm hakları saklıdır.</div>
+            <div class="flex items-center gap-4">
+                <a href="privacy-policy.html" class="hover:text-rodiora-blue">Gizlilik Politikası</a>
+                <a href="../" class="hover:text-rodiora-blue">rodiora</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
