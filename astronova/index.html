@@ -91,6 +91,21 @@
                     </div>
                 </div>
 
+                <div class="mt-12">
+                    <div class="flex items-end justify-between gap-4 mb-4">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-rodiora-coral block mb-1">TANITIM VİDEOSU</span>
+                            <h2 class="font-extrabold text-2xl sm:text-3xl text-rodiora-navy">Astronova'yı izleyin</h2>
+                        </div>
+                        <a href="https://www.youtube.com/watch?v=PSE1s8l4Tw0" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-2 text-sm font-bold text-rodiora-navy hover:text-rodiora-coral transition-colors"><i class="fa-brands fa-youtube text-rodiora-coral"></i><span>YouTube'da aç</span></a>
+                    </div>
+                    <button type="button" class="yt-lite group relative block w-full aspect-video rounded-[24px] overflow-hidden bg-rodiora-navy" data-id="PSE1s8l4Tw0" data-title="Astronova tanıtım videosu" aria-label="Astronova tanıtım videosunu oynat">
+                            <img src="https://i.ytimg.com/vi/PSE1s8l4Tw0/hqdefault.jpg" alt="Astronova tanıtım videosu" loading="lazy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute inset-0 bg-rodiora-navy/20 group-hover:bg-rodiora-navy/10 transition-colors"></span>
+                            <span class="absolute inset-0 m-auto w-16 h-16 rounded-full bg-rodiora-coral text-white flex items-center justify-center shadow-lg text-xl transition-transform group-hover:scale-110"><i class="fa-solid fa-play ml-1"></i></span>
+                        </button>
+                </div>
+
                 <div class="mt-12 rounded-[28px] bg-rodiora-navy text-white p-7 sm:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
                     <div>
                         <div class="text-xs font-bold uppercase tracking-widest text-rodiora-amber mb-2">GİZLİLİK</div>
@@ -137,5 +152,14 @@
             </div>
         </div>
     </footer>
+    <script>
+        // Lightweight YouTube embed: shows the thumbnail, loads the player only on click
+        document.querySelectorAll('.yt-lite').forEach(function (el) {
+            el.addEventListener('click', function () {
+                var id = el.getAttribute('data-id');
+                el.innerHTML = '<iframe class="absolute inset-0 w-full h-full" src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0" title="' + el.getAttribute('data-title') + '" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+            }, { once: true });
+        });
+    </script>
 </body>
 </html>
